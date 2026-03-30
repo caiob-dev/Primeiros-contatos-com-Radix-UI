@@ -1,0 +1,42 @@
+.SliderRoot {
+	position: relative;
+	display: flex;
+	align-items: center;
+	user-select: none;
+	touch-action: none;
+	width: 200px;
+	height: 20px;
+}
+
+.SliderTrack {
+	background-color: #E6E0E9;
+	position: relative;
+	flex-grow: 1;
+	border-radius: 9999px;
+	height: 3px;
+}
+
+.SliderRange {
+	position: absolute;
+	background-color: #6750A4;
+	border-radius: 9999px;
+	height: 100%;
+}
+
+.SliderThumb {
+	display: block;
+	width: 20px;
+	height: 20px;
+	background-color: #6750A4;
+	box-shadow: 0 2px 10px #000;
+	border-radius: 10px;
+}
+.SliderThumb:hover {
+	background-color: #6750A4;
+}
+.SliderThumb:focus {
+	outline: none;
+	box-shadow: 0 0 0 5px;
+}
+
+/* #E6E0E9 , #6750A4 , #000000 */
